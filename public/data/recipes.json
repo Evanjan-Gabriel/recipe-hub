@@ -1,0 +1,299 @@
+[
+  {
+    "id": "rec-001",
+    "name": "Sri Lankan Chicken Curry",
+    "description": "A rich and aromatic traditional chicken curry simmered in roasted curry powder, coconut milk, and fragrant curry leaves.",
+    "category": "Main Course",
+    "cuisine": "Sri Lankan",
+    "preparationTime": 20,
+    "cookingTime": 35,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      "1 kg bone-in chicken pieces, skinless",
+      "2 tbsp Sri Lankan roasted curry powder",
+      "1 tsp chili powder",
+      "1/2 tsp turmeric powder",
+      "1 large red onion, sliced",
+      "3 cloves garlic, minced",
+      "1 inch ginger, grated",
+      "1 sprig fresh curry leaves",
+      "1 piece pandan leaf (rampe)",
+      "1 cup thick coconut milk",
+      "2 tbsp coconut oil",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Marinate the chicken pieces with roasted curry powder, chili powder, turmeric, and salt for 15 minutes.",
+      "Heat coconut oil in a clay pot or heavy pan over medium heat and sauté onions, garlic, ginger, curry leaves, and pandan leaf until fragrant.",
+      "Add the marinated chicken and stir well to coat with the aromatics, cooking for 5 minutes.",
+      "Pour in 1/2 cup of water, cover, and simmer on medium-low heat for 20 minutes until the chicken is tender.",
+      "Stir in the thick coconut milk, bring to a gentle simmer for 5 minutes without boiling, and serve hot with steamed rice."
+    ],
+    "image": "/images/sri-lankan-chicken-curry.jpg"
+  },
+  {
+    "id": "rec-002",
+    "name": "Pol Sambol (Coconut Relish)",
+    "description": "A fiery, tangy, and fresh Sri Lankan grated coconut relish spiced with red chilies, lime juice, and Maldive fish.",
+    "category": "Side Dish",
+    "cuisine": "Sri Lankan",
+    "preparationTime": 15,
+    "cookingTime": 0,
+    "servings": 6,
+    "difficulty": "Easy",
+    "ingredients": [
+      "2 cups freshly grated coconut",
+      "1 tbsp chili flakes or red chili powder",
+      "1 medium red onion, finely chopped",
+      "1 tbsp Maldive fish flakes (optional)",
+      "2 tbsp fresh lime juice",
+      "1/2 tsp black pepper",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Combine the chopped red onion, chili flakes, black pepper, and salt in a mortar and pestle or mixing bowl.",
+      "Pound or mash the onion and spices together until the onion releases its juices.",
+      "Add the grated coconut and Maldive fish flakes, mixing thoroughly until the coconut turns an even vibrant orange-red.",
+      "Squeeze fresh lime juice over the mixture, toss well, and adjust salt to taste before serving."
+    ],
+    "image": "/images/pol-sambol.jpg"
+  },
+  {
+    "id": "rec-003",
+    "name": "Classic Spaghetti Carbonara",
+    "description": "An authentic Roman pasta dish made with silky eggs, sharp Pecorino Romano cheese, crispy guanciale, and freshly cracked black pepper.",
+    "category": "Main Course",
+    "cuisine": "Italian",
+    "preparationTime": 10,
+    "cookingTime": 15,
+    "servings": 2,
+    "difficulty": "Medium",
+    "ingredients": [
+      "200g spaghetti",
+      "100g guanciale or pancetta, diced",
+      "2 large egg yolks plus 1 whole egg",
+      "50g Pecorino Romano cheese, finely grated",
+      "1 tsp freshly ground black pepper",
+      "Salt for pasta water"
+    ],
+    "instructions": [
+      "Bring a large pot of salted water to a boil and cook the spaghetti until al dente.",
+      "Meanwhile, cook the diced guanciale in a dry skillet over medium heat until crispy and the fat has rendered.",
+      "In a bowl, whisk together the eggs, grated Pecorino Romano, and black pepper into a thick paste.",
+      "Reserve 1/2 cup of pasta cooking water, then drain the spaghetti and add it directly to the skillet off the heat.",
+      "Pour the egg and cheese mixture over the warm pasta, tossing rapidly while adding splashes of pasta water until a creamy sauce forms."
+    ],
+    "image": "/images/spaghetti-carbonara.jpg"
+  },
+  {
+    "id": "rec-004",
+    "name": "Fluffy Buttermilk Pancakes",
+    "description": "Light, golden breakfast pancakes with tender centers, served warm with maple syrup and fresh berries.",
+    "category": "Breakfast",
+    "cuisine": "American",
+    "preparationTime": 10,
+    "cookingTime": 15,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      "1.5 cups all-purpose flour",
+      "2 tbsp granulated sugar",
+      "1 tsp baking powder",
+      "1/2 tsp baking soda",
+      "1/4 tsp salt",
+      "1.25 cups buttermilk",
+      "1 large egg",
+      "3 tbsp unsalted butter, melted",
+      "1 tsp vanilla extract"
+    ],
+    "instructions": [
+      "Whisk together the flour, sugar, baking powder, baking soda, and salt in a large mixing bowl.",
+      "In a separate bowl, whisk the buttermilk, egg, melted butter, and vanilla extract.",
+      "Pour the wet ingredients into the dry ingredients and gently fold until just combined (a few lumps are fine).",
+      "Heat a lightly greased non-stick skillet over medium heat and pour 1/4 cup of batter per pancake.",
+      "Cook until bubbles form on the surface, flip, and cook for another 1 to 2 minutes until golden brown."
+    ],
+    "image": "/images/buttermilk-pancakes.jpg"
+  },
+  {
+    "id": "rec-005",
+    "name": "Vegetable Stir-Fry with Tofu",
+    "description": "Crisp seasonal vegetables and golden pan-seared tofu tossed in a savory garlic-ginger soy glaze.",
+    "category": "Main Course",
+    "cuisine": "Chinese",
+    "preparationTime": 15,
+    "cookingTime": 12,
+    "servings": 3,
+    "difficulty": "Easy",
+    "ingredients": [
+      "250g firm tofu, pressed and cubed",
+      "1 cup broccoli florets",
+      "1 red bell pepper, sliced",
+      "1 medium carrot, thinly sliced",
+      "2 tbsp soy sauce",
+      "1 tbsp oyster or hoisin sauce",
+      "1 tsp sesame oil",
+      "2 cloves garlic, minced",
+      "1 tbsp vegetable oil",
+      "1 tsp cornstarch mixed with 2 tbsp water"
+    ],
+    "instructions": [
+      "Heat vegetable oil in a wok over high heat and sear the tofu cubes until golden on all sides, then remove and set aside.",
+      "Add broccoli, carrots, and bell pepper to the wok and stir-fry for 4 minutes until crisp-tender.",
+      "Add minced garlic and cook for 30 seconds until fragrant.",
+      "Return the tofu to the wok, pour in the soy sauce, hoisin sauce, sesame oil, and cornstarch slurry.",
+      "Toss everything together for 1 to 2 minutes until the sauce thickens and coats the vegetables."
+    ],
+    "image": "/images/vegetable-tofu-stir-fry.jpg"
+  },
+  {
+    "id": "rec-006",
+    "name": "Classic Beef Tacos",
+    "description": "Seasoned ground beef loaded into warm tortillas with fresh pico de gallo, shredded cheddar, and crisp lettuce.",
+    "category": "Main Course",
+    "cuisine": "Mexican",
+    "preparationTime": 15,
+    "cookingTime": 15,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      "500g lean ground beef",
+      "1 tbsp chili powder",
+      "1 tsp ground cumin",
+      "1/2 tsp paprika",
+      "1/2 tsp garlic powder",
+      "8 small corn or flour tortillas",
+      "1 cup shredded romaine lettuce",
+      "1 cup diced tomatoes",
+      "1/2 cup shredded cheddar cheese",
+      "1/4 cup sour cream"
+    ],
+    "instructions": [
+      "Brown the ground beef in a skillet over medium-high heat, breaking it up with a spoon, and drain excess fat.",
+      "Stir in chili powder, cumin, paprika, garlic powder, salt, and 1/4 cup of water; simmer for 5 minutes.",
+      "Warm the tortillas in a dry pan or microwave for 20 seconds until pliable.",
+      "Spoon the seasoned beef into each tortilla and top with lettuce, diced tomatoes, cheese, and sour cream."
+    ],
+    "image": "/images/classic-beef-tacos.jpg"
+  },
+  {
+    "id": "rec-007",
+    "name": "Fudgy Dark Chocolate Brownies",
+    "description": "Decadent, crackly-top brownies baked with melted dark chocolate and cocoa powder for an ultra-fudgy center.",
+    "category": "Dessert",
+    "cuisine": "American",
+    "preparationTime": 15,
+    "cookingTime": 28,
+    "servings": 9,
+    "difficulty": "Medium",
+    "ingredients": [
+      "150g dark chocolate (70%), chopped",
+      "115g unsalted butter",
+      "1 cup granulated sugar",
+      "2 large eggs, room temperature",
+      "1 tsp vanilla extract",
+      "1/2 cup all-purpose flour",
+      "1/4 cup unsweetened cocoa powder",
+      "1/4 tsp salt"
+    ],
+    "instructions": [
+      "Preheat your oven to 175°C (350°F) and line an 8-inch square baking pan with parchment paper.",
+      "Melt the dark chocolate and butter together in a heatproof bowl over simmering water, then let cool slightly.",
+      "Whisk the sugar, eggs, and vanilla into the melted chocolate mixture until glossy and smooth.",
+      "Gently fold in the flour, cocoa powder, and salt with a spatula until no dry streaks remain.",
+      "Spread the batter evenly into the pan and bake for 25 to 28 minutes until a toothpick comes out with moist crumbs."
+    ],
+    "image": "/images/dark-chocolate-brownies.jpg"
+  },
+  {
+    "id": "rec-008",
+    "name": "Mediterranean Greek Salad",
+    "description": "A refreshing, no-cook salad bursting with ripe tomatoes, crisp cucumbers, Kalamata olives, and creamy feta cheese.",
+    "category": "Salad",
+    "cuisine": "Greek",
+    "preparationTime": 15,
+    "cookingTime": 0,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      "3 large ripe tomatoes, cut into wedges",
+      "1 English cucumber, sliced into half-moons",
+      "1/2 red onion, thinly sliced",
+      "1/2 cup Kalamata olives, pitted",
+      "150g block feta cheese",
+      "3 tbsp extra-virgin olive oil",
+      "1 tbsp red wine vinegar",
+      "1 tsp dried oregano",
+      "Salt and black pepper to taste"
+    ],
+    "instructions": [
+      "Arrange the tomato wedges, sliced cucumber, red onion, and Kalamata olives in a wide shallow salad bowl.",
+      "Place the block of feta cheese on top of the vegetables (or crumble it lightly).",
+      "Whisk together the olive oil, red wine vinegar, dried oregano, salt, and pepper in a small cup.",
+      "Drizzle the dressing evenly over the salad right before serving."
+    ],
+    "image": "/images/greek-salad.jpg"
+  },
+  {
+    "id": "rec-009",
+    "name": "Homemade Chicken Ramen",
+    "description": "Comforting Japanese noodle soup with savory miso-soy broth, tender sliced chicken, soft-boiled eggs, and scallions.",
+    "category": "Soup",
+    "cuisine": "Japanese",
+    "preparationTime": 25,
+    "cookingTime": 30,
+    "servings": 2,
+    "difficulty": "Hard",
+    "ingredients": [
+      "2 portions fresh ramen noodles",
+      "4 cups chicken stock",
+      "2 tbsp white miso paste",
+      "2 tbsp soy sauce",
+      "1 tbsp mirin",
+      "2 cloves garlic, smashed",
+      "1 inch ginger, sliced",
+      "200g boneless chicken breast",
+      "2 large eggs",
+      "2 green onions, thinly sliced"
+    ],
+    "instructions": [
+      "Simmer the chicken stock with garlic, ginger, soy sauce, and mirin in a pot for 15 minutes, then whisk in the miso paste.",
+      "Poach the chicken breast gently in the simmering broth for 12 minutes until cooked through, then remove and slice.",
+      "Boil the eggs in a separate pot for exactly 6.5 minutes, transfer to an ice bath, peel, and halve.",
+      "Cook the ramen noodles according to package directions and divide between two deep bowls.",
+      "Ladle the hot broth over the noodles and top with sliced chicken, soft-boiled egg halves, and green onions."
+    ],
+    "image": "/images/chicken-ramen.jpg"
+  },
+  {
+    "id": "rec-010",
+    "name": "Garlic Butter Shrimp Scampi",
+    "description": "Juicy shrimp sautéed in a bright garlic, lemon, and white wine butter sauce served over linguine.",
+    "category": "Main Course",
+    "cuisine": "Italian",
+    "preparationTime": 10,
+    "cookingTime": 10,
+    "servings": 3,
+    "difficulty": "Medium",
+    "ingredients": [
+      "400g large shrimp, peeled and deveined",
+      "250g linguine pasta",
+      "4 tbsp unsalted butter",
+      "2 tbsp olive oil",
+      "4 cloves garlic, minced",
+      "1/4 tsp red pepper flakes",
+      "1/3 cup dry white wine or chicken broth",
+      "2 tbsp fresh lemon juice",
+      "1/4 cup fresh parsley, chopped"
+    ],
+    "instructions": [
+      "Cook the linguine in salted boiling water until al dente, then drain.",
+      "Heat olive oil and 2 tablespoons of butter in a large skillet over medium-high heat.",
+      "Season shrimp with salt and cook for 1.5 minutes per side until pink, then transfer to a plate.",
+      "Add garlic and red pepper flakes to the skillet for 30 seconds, then pour in white wine and lemon juice and simmer for 2 minutes.",
+      "Swirl in the remaining butter, toss in the cooked linguine, shrimp, and fresh parsley, and serve immediately."
+    ],
+    "image": "/images/shrimp-scampi.jpg"
+  }
+]
