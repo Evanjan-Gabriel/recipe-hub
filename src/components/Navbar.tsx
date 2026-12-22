@@ -1,17 +1,17 @@
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 
 function Navbar() {
     return (
-        <header>
-            <nav aria-label="Main Navigation">
-                <Link to="/" aria-label="RecipeHub Home">
+        <header className="site-header">
+            <nav className="navbar" aria-label="Main Navigation">
+                <Link to="/" className="navbar-brand" aria-label="RecipeHub Home">
                     RecipeHub
                 </Link>
 
-                <div>
-                    <Link to="/">Home</Link>
-                    <Link to="/recipes">Explore Recipes</Link>
-                    <Link to="/login">Login</Link>
+                <div className="navbar-links">
+                    <NavLink to="/">Home</NavLink>
+                    <NavLink to="/recipes">Explore Recipes</NavLink>
+                    <NavLink to="/login">Login</NavLink>
                 </div>
             </nav>
         </header>
