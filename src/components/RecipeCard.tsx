@@ -10,7 +10,7 @@ function RecipeCard({ recipe }: RecipeCardProps) {
     return (
         // Semantic <article> wrapper representing a self-contained recipe preview card
         <article className="recipe-card">
-            //Clickable thumbnail image linking to the full recipe details page
+            {/*Clickable thumbnail image linking to the full recipe details page*/}
             <Link
                 to={`/recipes/${recipe.id}`}
                 className="recipe-card-image-link"
@@ -22,9 +22,9 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                     className="recipe-card-image" />
             </Link>
             
-            // Container for the recipe's textual content and metadata
+            {/*Container for the recipe's textual content and metadata*/}
             <div className="recipe-card-content">
-                // Displaying recipe category and difficulty level
+                {/* Displaying recipe category and difficulty level */}
                 <div className="recipe-card-details">
                     <span className="recipe-category">
                         {recipe.category}
@@ -34,17 +34,17 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                     </span>
                 </div>
 
-                // Recipe title and description
+                {/* Recipe title and description */}
                 <h2 className="recipe-card-title">
                     {recipe.name}
                 </h2>
 
-                // Displaying the recipe description
+                {/* Displaying the recipe description */}
                 <p className="recipe-card-description">
                     {recipe.description}
                 </p>
 
-                // Displaying preparation and cooking times
+                {/* Displaying preparation and cooking times */}
                 <div className="recipe-card-meta">
                     <span>
                         Prep: {recipe.preparationTime} mins
@@ -54,7 +54,7 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                     </span>
                 </div>
                 
-                // Link to view the full recipe details
+                {/* Link to view the full recipe details */}
                 <Link
                     to={`/recipes/${recipe.id}`}
                     className="recipe-card-link"
