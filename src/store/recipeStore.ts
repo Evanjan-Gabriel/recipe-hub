@@ -2,18 +2,21 @@ import { create } from 'zustand';
 import type { Recipe } from '../types/Recipe';
 import { getRecipes } from '../services/recipeService';
 
-interface RecipeState{
+interface RecipeState {
     // Array containing all fetched recipe objects
     recipes: Recipe[];
 
-    //Indicates whether a recipe fetch request is currently in progress
+    // Indicates whether a recipe fetch request is currently in progress
     isLoading: boolean;
 
-    //Stores an error message if fetching fails, or null when there is no error
+    // Stores an error message if fetching fails, or null when there is no error
     error: string | null;
 
-    //Asynchronous action that retrieves recipes and updates the store state
+    // Asynchronous action that retrieves recipes and updates the store state
     fetchRecipes: () => Promise<void>;
+
+    // Action that adds a new recipe to the store
+    addRecipe: (recipe: Recipe) => void;
 }
 
 export const useRecipeStore = create<RecipeState>((set) => ({
@@ -26,19 +29,19 @@ export const useRecipeStore = create<RecipeState>((set) => ({
     fetchRecipes: async () => {
 
         // Start loading and clear any previous error messages
-        set({ isLoading: true, error:null });
+        set({ isLoading: true, error: null });
 
         try {
-            //Await the recipe list from the API/service
+            // Await the recipe list from the service
             const recipes = await getRecipes();
 
-            //Save the fetched recipes into the store and stop loading
+            // Save the fetched recipes into the store and stop loading
             set({
                 recipes: recipes,
                 isLoading: false
             });
         } catch (error) {
-            //If an error occurs, extract a readable message and stop loading
+            // If an error occurs, extract a readable message and stop loading
             set({
                 error: error instanceof Error
                     ? error.message
@@ -46,5 +49,12 @@ export const useRecipeStore = create<RecipeState>((set) => ({
                 isLoading: false
             });
         }
+    },
+
+    // Action to add a new recipe to the existing collection
+    addRecipe: (recipe) => {
+        set((state) => ({
+            recipes: [...state.recipes, recipe]
+        }));
     }
 }));

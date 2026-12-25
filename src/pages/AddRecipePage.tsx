@@ -1,5 +1,7 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Recipe } from "../types/Recipe";
+import { useNavigate } from 'react-router-dom';
+import { useRecipeStore } from '../store/recipeStore';
 
 // Form data excludes the automatically generated recipe ID.
 // Difficulty and numeric fields can be empty before the user enters their values.
@@ -28,6 +30,20 @@ type RecipeFormErrors = {
 };
 
 function AddRecipePage() {
+
+    const recipes = useRecipeStore((state) => state.recipes);
+    const isLoading = useRecipeStore((state) => state.isLoading);
+    const error = useRecipeStore((state) => state.error);
+
+    const fetchRecipes = useRecipeStore((state) => state.fetchRecipes);
+    const addRecipe = useRecipeStore((state) => state.addRecipe);
+    const navigate = useNavigate();
+
+    useEffect(() => {
+        if (recipes.length === 0 && !isLoading && !error) {
+            fetchRecipes();
+        }
+    }, [recipes.length, isLoading, error, fetchRecipes]);
 
     // Stores all the information entered into the recipe form.
     const [formData, setFormData] = useState<RecipeFormData>({
@@ -148,6 +164,59 @@ function AddRecipePage() {
         if (Object.keys(validationErrors).length > 0) {
             return;
         }
+
+        // Prevent submission while recipes are loading.
+        if (isLoading) {
+            return;
+        }
+
+        // Prevent submission if the initial recipes could not be loaded.
+        if (error || recipes.length === 0) {
+            return;
+        }
+
+        // Find the highest existing numeric recipe ID.
+        const highestRecipeNumber = recipes.reduce((highestNumber, recipe) => {
+            const match = recipe.id.match(/^rec-(\d+)$/);
+
+            if (!match) {
+                return highestNumber;
+            }
+
+            return Math.max(highestNumber, Number(match[1]));
+        }, 0);
+
+        // Generate the next recipe ID.
+        const nextRecipeId = `rec-${String(highestRecipeNumber + 1).padStart(3, "0")}`;
+
+        // Create a complete recipe object from the validated form data.
+        const newRecipe: Recipe = {
+            id: nextRecipeId,
+            name: formData.name.trim(),
+            description: formData.description.trim(),
+            category: formData.category,
+            cuisine: formData.cuisine.trim(),
+            preparationTime: Number(formData.preparationTime),
+            cookingTime: Number(formData.cookingTime),
+            servings: Number(formData.servings),
+            difficulty: formData.difficulty as Recipe["difficulty"],
+            ingredients: formData.ingredients
+                .map((ingredient) => ingredient.trim())
+                .filter((ingredient) => ingredient !== ""),
+            instructions: formData.instructions
+                .map((instruction) => instruction.trim())
+                .filter((instruction) => instruction !== ""),
+            image: formData.image.trim()
+        };
+
+        // Add the new recipe to the Zustand store.
+        addRecipe(newRecipe);
+
+        // Clear the form after successfully adding the recipe.
+        handleClear();
+
+        // Navigate to the newly created recipe's details page.
+        navigate(`/recipes/${newRecipe.id}`);
     }
 
     // Clears all recipe form fields and validation errors.
@@ -167,6 +236,22 @@ function AddRecipePage() {
         });
 
         setErrors({});
+    }
+
+    if (isLoading || (recipes.length === 0 && !error)) {
+        return (
+            <section className="page-section">
+                <p>Loading recipes...</p>
+            </section>
+        );
+    }
+
+    if (error) {
+        return (
+            <section className="page-section">
+                <p role="alert">{error}</p>
+            </section>
+        );
     }
 
     return (

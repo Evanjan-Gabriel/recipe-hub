@@ -19,8 +19,10 @@ function RecipesPage() {
     const [selectedDifficulty, setSelectedDifficulty] = useState("All");
 
     useEffect(() => {
-        fetchRecipes();
-    }, [fetchRecipes]);
+        if (recipes.length === 0 && !isLoading && !error) {
+            fetchRecipes();
+        }
+    }, [recipes.length, isLoading, error, fetchRecipes]);
 
     // Filter recipes according to the search term, category and difficulty
     const filteredRecipes = recipes.filter((recipe) => {
