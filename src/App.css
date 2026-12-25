@@ -316,3 +316,9 @@
         padding: 22px;
     }
 }
+
+/* Back link spacing on the recipe details page */
+.recipe-details-back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
