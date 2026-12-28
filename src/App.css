@@ -80,6 +80,31 @@
     color: var(--color-primary);
 }
 
+/* Navbar logout button */
+
+.navbar-logout-button {
+    min-height: 36px;
+    padding: 7px 15px;
+    color: var(--color-primary);
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+    border-radius: 7px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar-logout-button:hover {
+    color: #ffffff;
+    background-color: var(--color-primary);
+}
+
+.navbar-logout-button:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
 /* Footer */
 
 .site-footer {
@@ -449,15 +474,23 @@
 }
 
 .submit-button {
+    min-height: 42px;
+    padding: 10px 20px;
     color: #ffffff;
     background-color: var(--color-primary);
     border: 1px solid var(--color-primary);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .submit-button:hover {
     background-color: var(--color-primary-dark);
     border-color: var(--color-primary-dark);
 }
+
 
 .clear-button {
     color: var(--color-heading);
