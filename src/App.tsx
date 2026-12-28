@@ -6,18 +6,21 @@ import RecipeDetailsPage from "./pages/RecipeDetailsPage";
 import LoginPage from "./pages/LoginPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import AddRecipePage from "./pages/AddRecipePage";
+import ProtectedRoute from "./components/ProtectedRoute";
 
-function App(){
-  return(
+function App() {
+  return (
     <HashRouter>
       <Routes>
         <Route element={<MainLayout />}>
-          <Route path="/" element={<HomePage />}/>
-          <Route path="/recipes" element={<RecipesPage />}/>
-          <Route path="/recipes/:id" element={<RecipeDetailsPage />}/>
-          <Route path="/login" element={<LoginPage />}/>
-          <Route path="/add-recipe" element={<AddRecipePage />}/>
-          <Route path="*" element={<NotFoundPage />}/>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/recipes" element={<RecipesPage />} />
+          <Route path="/recipes/:id" element={<RecipeDetailsPage />} />
+          <Route path="/login" element={<LoginPage />} />
+          <Route element={<ProtectedRoute />}>
+            <Route path="/add-recipe" element={<AddRecipePage />} />
+          </Route>
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
     </HashRouter>
