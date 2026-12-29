@@ -1,10 +1,16 @@
 import type { Recipe } from '../types/Recipe';
+import { Link } from 'react-router-dom';
+import { useAuthStore } from '../store/authStore';
 
 interface RecipeDetailsProps {
     recipe: Recipe;
 }
 
 function RecipeDetails({ recipe }: RecipeDetailsProps) {
+
+    // Get the user's authentication status
+    const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
+
     return (
         <article className="recipe-details">
             <img
@@ -18,6 +24,16 @@ function RecipeDetails({ recipe }: RecipeDetailsProps) {
                 </span>
                 <h1>{recipe.name}</h1>
                 <p>{recipe.description}</p>
+
+                {isAuthenticated && (
+                    <Link
+                        to={`/recipes/${recipe.id}/edit`}
+                        className="submit-button"
+                    >
+                        Edit Recipe
+                    </Link>
+                )}
+
                 <div className="recipe-details-meta">
                     <span>Cuisine: {recipe.cuisine}</span>
                     <span>Preparation: {recipe.preparationTime} mins</span>
