@@ -1,4 +1,4 @@
-import { Link, NavLink, useNavigate } from 'react-router-dom';
+import { Link, NavLink, useNavigate, useLocation } from 'react-router-dom';
 import { useAuthStore } from '../store/authStore';
 
 function Navbar() {
@@ -12,6 +12,9 @@ function Navbar() {
 
     // Handles navigation after logout
     const navigate = useNavigate();
+
+    // Gets the current page pathname
+    const location = useLocation();
 
     // Logs the user out and redirects to Home
     function handleLogout() {
@@ -40,7 +43,12 @@ function Navbar() {
                             Logout
                         </button>
                     ) : (
-                        <NavLink to="/login">Login</NavLink>
+                        <NavLink
+                            to="/login"
+                            state={{ from: { pathname: location.pathname}}}
+                        >
+                            Login
+                        </NavLink>
                     )}
                 </div>
             </nav>

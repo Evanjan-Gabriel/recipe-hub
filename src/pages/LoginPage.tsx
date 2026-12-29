@@ -24,7 +24,7 @@ function LoginPage(){
     // Gets the original page the user wanted to visit
     const from = (location.state as { 
         from?: { pathname?: string } } | null)
-        ?.from?.pathname || '/add-recipe';
+        ?.from?.pathname || '/';
 
     //Handles form submission
     function handleSubmit(event: React.SubmitEvent<HTMLFormElement>){
