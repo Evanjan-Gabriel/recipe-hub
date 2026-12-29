@@ -17,6 +17,9 @@ interface RecipeState {
 
     // Action that adds a new recipe to the store
     addRecipe: (recipe: Recipe) => void;
+
+    // Action that updates an existing recipe in the store
+    updateRecipe: (recipe: Recipe) => void;
 }
 
 export const useRecipeStore = create<RecipeState>((set) => ({
@@ -55,6 +58,15 @@ export const useRecipeStore = create<RecipeState>((set) => ({
     addRecipe: (recipe) => {
         set((state) => ({
             recipes: [...state.recipes, recipe]
+        }));
+    },
+
+    // Action to update an existing recipe in the collection
+    updateRecipe: (updatedRecipe) => {
+        set((state) => ({
+            recipes: state.recipes.map((recipe) =>
+                recipe.id === updatedRecipe.id ? updatedRecipe : recipe
+            )
         }));
     }
 }));
