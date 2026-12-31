@@ -20,6 +20,9 @@ interface RecipeState {
 
     // Action that updates an existing recipe in the store
     updateRecipe: (recipe: Recipe) => void;
+
+    // Action that deletes an existing recipe from the store
+    deleteRecipe: (id: string) => void;
 }
 
 export const useRecipeStore = create<RecipeState>((set) => ({
@@ -67,6 +70,13 @@ export const useRecipeStore = create<RecipeState>((set) => ({
             recipes: state.recipes.map((recipe) =>
                 recipe.id === updatedRecipe.id ? updatedRecipe : recipe
             )
+        }));
+    },
+
+    //Action to delete an exicting recipe from the collection
+    deleteRecipe: (id) => {
+        set((state) => ({
+            recipes: state.recipes.filter((recipe) => recipe.id !== id)
         }));
     }
 }));
