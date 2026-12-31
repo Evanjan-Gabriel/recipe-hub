@@ -30,7 +30,7 @@
       "Pour in 1/2 cup of water, cover, and simmer on medium-low heat for 20 minutes until the chicken is tender.",
       "Stir in the thick coconut milk, bring to a gentle simmer for 5 minutes without boiling, and serve hot with steamed rice."
     ],
-    "image": "/images/sri-lankan-chicken-curry.jpg"
+    "image": "images/sri-lankan-chicken-curry.jpg"
   },
   {
     "id": "rec-002",
@@ -57,7 +57,7 @@
       "Add the grated coconut and Maldive fish flakes, mixing thoroughly until the coconut turns an even vibrant orange-red.",
       "Squeeze fresh lime juice over the mixture, toss well, and adjust salt to taste before serving."
     ],
-    "image": "/images/pol-sambol.jpg"
+    "image": "images/pol-sambol.jpg"
   },
   {
     "id": "rec-003",
@@ -84,7 +84,7 @@
       "Reserve 1/2 cup of pasta cooking water, then drain the spaghetti and add it directly to the skillet off the heat.",
       "Pour the egg and cheese mixture over the warm pasta, tossing rapidly while adding splashes of pasta water until a creamy sauce forms."
     ],
-    "image": "/images/spaghetti-carbonara.jpg"
+    "image": "images/spaghetti-carbonara.jpg"
   },
   {
     "id": "rec-004",
@@ -114,7 +114,7 @@
       "Heat a lightly greased non-stick skillet over medium heat and pour 1/4 cup of batter per pancake.",
       "Cook until bubbles form on the surface, flip, and cook for another 1 to 2 minutes until golden brown."
     ],
-    "image": "/images/buttermilk-pancakes.jpg"
+    "image": "images/buttermilk-pancakes.jpg"
   },
   {
     "id": "rec-005",
@@ -145,7 +145,7 @@
       "Return the tofu to the wok, pour in the soy sauce, hoisin sauce, sesame oil, and cornstarch slurry.",
       "Toss everything together for 1 to 2 minutes until the sauce thickens and coats the vegetables."
     ],
-    "image": "/images/vegetable-tofu-stir-fry.jpg"
+    "image": "images/vegetable-tofu-stir-fry.jpg"
   },
   {
     "id": "rec-006",
@@ -175,7 +175,7 @@
       "Warm the tortillas in a dry pan or microwave for 20 seconds until pliable.",
       "Spoon the seasoned beef into each tortilla and top with lettuce, diced tomatoes, cheese, and sour cream."
     ],
-    "image": "/images/classic-beef-tacos.jpg"
+    "image": "images/classic-beef-tacos.jpg"
   },
   {
     "id": "rec-007",
@@ -204,7 +204,7 @@
       "Gently fold in the flour, cocoa powder, and salt with a spatula until no dry streaks remain.",
       "Spread the batter evenly into the pan and bake for 25 to 28 minutes until a toothpick comes out with moist crumbs."
     ],
-    "image": "/images/dark-chocolate-brownies.jpg"
+    "image": "images/dark-chocolate-brownies.jpg"
   },
   {
     "id": "rec-008",
@@ -233,7 +233,7 @@
       "Whisk together the olive oil, red wine vinegar, dried oregano, salt, and pepper in a small cup.",
       "Drizzle the dressing evenly over the salad right before serving."
     ],
-    "image": "/images/greek-salad.jpg"
+    "image": "images/greek-salad.jpg"
   },
   {
     "id": "rec-009",
@@ -264,7 +264,7 @@
       "Cook the ramen noodles according to package directions and divide between two deep bowls.",
       "Ladle the hot broth over the noodles and top with sliced chicken, soft-boiled egg halves, and green onions."
     ],
-    "image": "/images/chicken-ramen.jpg"
+    "image": "images/chicken-ramen.jpg"
   },
   {
     "id": "rec-010",
@@ -294,6 +294,6 @@
       "Add garlic and red pepper flakes to the skillet for 30 seconds, then pour in white wine and lemon juice and simmer for 2 minutes.",
       "Swirl in the remaining butter, toss in the cooked linguine, shrimp, and fresh parsley, and serve immediately."
     ],
-    "image": "/images/shrimp-scampi.jpg"
+    "image": "images/shrimp-scampi.jpg"
   }
 ]
