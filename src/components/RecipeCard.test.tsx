@@ -113,7 +113,7 @@ describe("RecipeCard component", () => {
         });
 
         const detailsLink = screen.getByRole("link", {
-            name: "View Recipe →"
+            name: "View Test Chicken Curry →"
         });
 
         // Assert

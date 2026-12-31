@@ -59,7 +59,7 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                     to={`/recipes/${recipe.id}`}
                     className="recipe-card-link"
                 >
-                    View Recipe →
+                    View {recipe.name} →
                 </Link>
             </div>
         </article>
