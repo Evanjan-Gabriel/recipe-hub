@@ -1,6 +1,7 @@
 import type { Recipe } from '../types/Recipe';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAuthStore } from '../store/authStore';
+import { useRecipeStore } from '../store/recipeStore';
 
 interface RecipeDetailsProps {
     recipe: Recipe;
@@ -10,6 +11,32 @@ function RecipeDetails({ recipe }: RecipeDetailsProps) {
 
     // Get the user's authentication status
     const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
+
+    //Get the delete recipe action from the Recipe Store
+    const deleteRecipe = useRecipeStore((state) => state.deleteRecipe);
+
+    //Handle navigation after deleting a recipe
+    const navigate = useNavigate();
+
+    //Funtion for handling deletion
+    function handleDelete() {
+
+        //Confirmation before deletion
+        const confirmed = window.confirm(
+            `Are you sure you want to delete "${recipe.name}"?`
+        );
+
+        //Stop deletion if user cancels
+        if (!confirmed) {
+            return;
+        }
+
+        //Delete the recipe from the Recipe Store
+        deleteRecipe(recipe.id);
+
+        //Redirection
+        navigate('/recipes');
+    }
 
     return (
         <article className="recipe-details">
@@ -26,12 +53,22 @@ function RecipeDetails({ recipe }: RecipeDetailsProps) {
                 <p>{recipe.description}</p>
 
                 {isAuthenticated && (
-                    <Link
-                        to={`/recipes/${recipe.id}/edit`}
-                        className="submit-button"
-                    >
-                        Edit Recipe
-                    </Link>
+                    <div className="recipe-details-actions">
+                        <Link
+                            to={`/recipes/${recipe.id}/edit`}
+                            className="recipe-action-button"
+                        >
+                            Edit Recipe
+                        </Link>
+
+                        <button
+                            type="button"
+                            className="recipe-action-button"
+                            onClick={handleDelete}
+                        >
+                            Delete Recipe
+                        </button>
+                    </div>
                 )}
 
                 <div className="recipe-details-meta">

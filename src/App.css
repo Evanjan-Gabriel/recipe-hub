@@ -388,6 +388,53 @@
     margin-bottom: 1.5rem;
 }
 
+/* Recipe details action buttons */
+
+.recipe-details-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.recipe-action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 42px;
+    flex: 0 0 140px;
+    padding: 10px 16px;
+    box-sizing: border-box;
+
+    color: #ffffff;
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: 8px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: inherit;
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.recipe-action-button:hover {
+    color: #ffffff;
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+}
+
+.recipe-action-button:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
 /* Recipe form and validation */
 
 .recipe-form {
