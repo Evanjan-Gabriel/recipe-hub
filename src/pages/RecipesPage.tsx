@@ -140,24 +140,27 @@ function RecipesPage() {
                 </div>
             )}
 
+            {/* Display a button to clear active search and filters */}
+            {!isLoading && !error && hasActiveFilters && (
+                <div className="recipe-clear-filters">
+                    <button
+                        type="button"
+                        className="clear-filters-button"
+                        onClick={() => {
+                            setSearchRecipeName("");
+                            setSelectedCategory("All");
+                            setSelectedDifficulty("All");
+                        }}
+                    >
+                        Clear Filters
+                    </button>
+                </div>
+            )}
+
             {/* Recipes exist, but none match their search or filters */}
             {!isLoading && !error && recipes.length > 0 && filteredRecipes.length === 0 && (
                 <div className="recipe-no-results">
                     <p>No recipes match your search or selected filters.</p>
-
-                    {hasActiveFilters && (
-                        <button
-                            type="button"
-                            className="clear-filters-button"
-                            onClick={() => {
-                                setSearchRecipeName("");
-                                setSelectedCategory("All");
-                                setSelectedDifficulty("All");
-                            }}
-                        >
-                            Clear Filters
-                        </button>
-                    )}
                 </div>
             )}
 

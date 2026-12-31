@@ -214,6 +214,12 @@
 
 /* Clear filters button */
 
+.recipe-clear-filters {
+    display: flex;
+    justify-content: flex-end;
+    margin: -16px 0 24px;
+}
+
 .clear-filters-button {
     padding: 11px 20px;
     color: #ffffff;
@@ -229,6 +235,11 @@
 .clear-filters-button:hover {
     background-color: var(--color-primary-dark);
     border-color: var(--color-primary-dark);
+}
+
+.clear-filters-button:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
 }
 
 /* Recipe grid */
